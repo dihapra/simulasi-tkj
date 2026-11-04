@@ -1,0 +1,20 @@
+[
+  {
+    "file": "lab_environment.glb",
+    "bytes": 4482436,
+    "nodes": 742,
+    "meshes": 703,
+    "triangles": 168950,
+    "scenes": 1,
+    "checks": "passed"
+  },
+  {
+    "file": "pc_modular.glb",
+    "bytes": 266592,
+    "nodes": 137,
+    "meshes": 111,
+    "triangles": 5168,
+    "scenes": 1,
+    "checks": "passed"
+  }
+]

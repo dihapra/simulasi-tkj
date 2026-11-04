@@ -1,0 +1,416 @@
+{
+  "version": 1,
+  "stage": "blender blockout + modular interaction assets",
+  "units": "meters",
+  "coordinates": "glTF / Three.js: X right, Y up, Z toward south; Blender (x,y,z) -> (x,z,-y)",
+  "roomSize": [
+    12,
+    3.2,
+    8
+  ],
+  "files": {
+    "environment": "lab_environment.glb",
+    "pc": "pc_modular.glb"
+  },
+  "environment": {
+    "hideInCutaway": [
+      "Wall_East_Full",
+      "Wall_South_Full",
+      "Wall_Door_Pier",
+      "Wall_Door_Lintel"
+    ],
+    "interactiveRoots": [
+      "Cabinet_inventory",
+      "Bench_assembly",
+      "Network_rack",
+      "Inventory_box",
+      "NPC_lab"
+    ],
+    "previewOnly": "Studio cameras, lights, preview PC and review animation are excluded. Characters use an articulated object hierarchy created at runtime from motion_group and animation_joint_positions_gltf extras."
+  },
+  "assembly": {
+    "root": "PC_Modular",
+    "parts": [
+      {
+        "id": "case",
+        "node": "Part_Case",
+        "snapTarget": null,
+        "installedPosition": [
+          0,
+          0,
+          0
+        ],
+        "snapOffset": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "cooler",
+        "node": "Part_Cooler",
+        "snapTarget": "Socket_Cooler",
+        "installedPosition": [
+          0.02,
+          0.315,
+          0.035
+        ],
+        "snapOffset": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "cpu",
+        "node": "Part_CPU",
+        "snapTarget": "Socket_CPU",
+        "installedPosition": [
+          0.055,
+          0.315,
+          0.035
+        ],
+        "snapOffset": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "data_sata",
+        "node": "Part_Data_SATA",
+        "snapTarget": "Socket_Data_SATA",
+        "installedPosition": [
+          0,
+          0,
+          0
+        ],
+        "snapOffset": [
+          -0.018,
+          0.17,
+          0.137
+        ]
+      },
+      {
+        "id": "motherboard",
+        "node": "Part_Motherboard",
+        "snapTarget": "Socket_Motherboard",
+        "installedPosition": [
+          0.082,
+          0.275,
+          0
+        ],
+        "snapOffset": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "power_atx",
+        "node": "Part_Power_ATX",
+        "snapTarget": "Socket_Power_ATX",
+        "installedPosition": [
+          0,
+          0,
+          0
+        ],
+        "snapOffset": [
+          0.058,
+          0.26,
+          -0.125
+        ]
+      },
+      {
+        "id": "power_cpu",
+        "node": "Part_Power_CPU",
+        "snapTarget": "Socket_Power_CPU",
+        "installedPosition": [
+          0,
+          0,
+          0
+        ],
+        "snapOffset": [
+          0.058,
+          0.412,
+          0.115
+        ]
+      },
+      {
+        "id": "power_sata",
+        "node": "Part_Power_SATA",
+        "snapTarget": "Socket_Power_SATA",
+        "installedPosition": [
+          0,
+          0,
+          0
+        ],
+        "snapOffset": [
+          -0.018,
+          0.15,
+          0.137
+        ]
+      },
+      {
+        "id": "psu",
+        "node": "Part_PSU",
+        "snapTarget": "Socket_PSU",
+        "installedPosition": [
+          0.012,
+          0.096,
+          -0.07
+        ],
+        "snapOffset": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "ram",
+        "node": "Part_RAM",
+        "snapTarget": "Socket_RAM_01",
+        "installedPosition": [
+          0.046,
+          0.295,
+          -0.075
+        ],
+        "snapOffset": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "side_panel",
+        "node": "Part_SidePanel",
+        "snapTarget": "Socket_SidePanel",
+        "installedPosition": [
+          -0.123,
+          0.245,
+          0
+        ],
+        "snapOffset": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "id": "ssd",
+        "node": "Part_SSD",
+        "snapTarget": "Socket_SSD",
+        "installedPosition": [
+          -0.018,
+          0.17,
+          0.15
+        ],
+        "snapOffset": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "sockets": [
+      {
+        "node": "Socket_Cooler",
+        "kind": "assembly",
+        "accepts": "cooler",
+        "position": [
+          0.02,
+          0.315,
+          0.035
+        ]
+      },
+      {
+        "node": "Socket_CPU",
+        "kind": "assembly",
+        "accepts": "cpu",
+        "position": [
+          0.055,
+          0.315,
+          0.035
+        ]
+      },
+      {
+        "node": "Socket_Data_SATA",
+        "kind": "assembly",
+        "accepts": "data_sata",
+        "position": [
+          -0.018,
+          0.17,
+          0.137
+        ]
+      },
+      {
+        "node": "Socket_LAN_PC01",
+        "kind": "network",
+        "accepts": "ethernet",
+        "position": [
+          0.056,
+          0.32,
+          -0.24
+        ]
+      },
+      {
+        "node": "Socket_Motherboard",
+        "kind": "assembly",
+        "accepts": "motherboard",
+        "position": [
+          0.082,
+          0.275,
+          0
+        ]
+      },
+      {
+        "node": "Socket_Power_ATX",
+        "kind": "assembly",
+        "accepts": "power_atx",
+        "position": [
+          0.058,
+          0.26,
+          -0.125
+        ]
+      },
+      {
+        "node": "Socket_Power_CPU",
+        "kind": "assembly",
+        "accepts": "power_cpu",
+        "position": [
+          0.058,
+          0.412,
+          0.115
+        ]
+      },
+      {
+        "node": "Socket_Power_SATA",
+        "kind": "assembly",
+        "accepts": "power_sata",
+        "position": [
+          -0.018,
+          0.15,
+          0.137
+        ]
+      },
+      {
+        "node": "Socket_PSU",
+        "kind": "assembly",
+        "accepts": "psu",
+        "position": [
+          0.012,
+          0.096,
+          -0.07
+        ]
+      },
+      {
+        "node": "Socket_RAM_01",
+        "kind": "assembly",
+        "accepts": "ram",
+        "position": [
+          0.046,
+          0.295,
+          -0.075
+        ]
+      },
+      {
+        "node": "Socket_RAM_02",
+        "kind": "assembly",
+        "accepts": "ram",
+        "position": [
+          0.046,
+          0.295,
+          -0.1
+        ]
+      },
+      {
+        "node": "Socket_SidePanel",
+        "kind": "assembly",
+        "accepts": "side_panel",
+        "position": [
+          -0.123,
+          0.245,
+          0
+        ]
+      },
+      {
+        "node": "Socket_SSD",
+        "kind": "assembly",
+        "accepts": "ssd",
+        "position": [
+          -0.018,
+          0.17,
+          0.15
+        ]
+      }
+    ],
+    "tutorialOrder": [
+      "motherboard",
+      "cpu",
+      "cooler",
+      "ram",
+      "ssd",
+      "psu",
+      "power_atx",
+      "power_cpu",
+      "data_sata",
+      "power_sata",
+      "side_panel"
+    ],
+    "note": "GLB contains installed component positions. Hide components on assembly start. Keep Part_Case visible. Snap using installedPosition or anchor minus snapOffset. ATX/EPS/SATA cables are static assembly assets; LAN runtime cable should be procedural."
+  },
+  "workstations": [
+    {
+      "id": "PC-01",
+      "root": "Desk_PC_01",
+      "pcSnap": "Slot_Desk_PC01",
+      "position": [
+        -3.8,
+        0,
+        0.6
+      ]
+    },
+    {
+      "id": "PC-02",
+      "root": "Desk_PC_02",
+      "pcSnap": "Slot_Desk_PC02",
+      "position": [
+        0,
+        0,
+        0.6
+      ]
+    },
+    {
+      "id": "PC-03",
+      "root": "Desk_PC_03",
+      "pcSnap": "Slot_Desk_PC03",
+      "position": [
+        3.5,
+        0,
+        0.6
+      ]
+    }
+  ],
+  "network": {
+    "upstream": "Router_school",
+    "switch": "Switch_Lab",
+    "pcPort": "Socket_LAN_PC01",
+    "switchPorts": [
+      "Socket_LAN_Switch01",
+      "Socket_LAN_Switch02",
+      "Socket_LAN_Switch03",
+      "Socket_LAN_Switch04",
+      "Socket_LAN_Switch05",
+      "Socket_LAN_Switch06",
+      "Socket_LAN_Switch07",
+      "Socket_LAN_Switch08"
+    ],
+    "reservedUplinkPort": 8
+  },
+  "limitations": [
+    "Not a playable game yet.",
+    "Cartoon characters use object joints and procedural walking, idle and carry poses; no skeletal skinning.",
+    "No baked lighting or performance certification on school hardware.",
+    "PC assembly is an educational simplification; not a hardware compatibility simulator."
+  ]
+}

@@ -1,0 +1,12 @@
+﻿Nama,Object_Name,X,Y,Z,Perkiraan_Dimensi_m,Fungsi
+Ruang lab,Room_shell,0,0,0,12x8x3.2,Lingkungan
+Pintu masuk,Door_entry,-6,-2.5,0,1.1x0.1x2.1,Interaksi awal
+Lemari inventaris,Cabinet_inventory,-4.9,2.8,0,1.7x0.65x2.0,Pilih komponen (UI)
+Kotak ajaib,Inventory_box,-4.2,2.0,0.8,0.6x0.4x0.35,Dibawa pemain
+Meja perakitan,Bench_assembly,-2.0,2.6,0,2.4x0.9x0.8,Mode perakitan
+Rak switch/router,Network_rack,3.4,2.9,0,1.0x0.55x1.8,Port jaringan
+Meja PC 1,Desk_PC_01,-3.8,-0.6,0,1.4x0.7x0.75,Snap point
+Meja PC 2,Desk_PC_02,0,-0.6,0,1.4x0.7x0.75,Snap point
+Meja PC 3,Desk_PC_03,3.5,-0.6,0,1.4x0.7x0.75,Snap point
+Player,Character_IT,-4.5,-2.3,0,0.55x0.45x1.7,Third person
+Guru/Kepala Lab,NPC_lab,-4.6,-1.2,0,0.55x0.45x1.7,Pemberi misi

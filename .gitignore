@@ -1,0 +1,8 @@
+node_modules/
+.pnpm-store/
+.pnpm-cache/
+dist/
+.env*
+test-results/
+output/
+*.blend1
